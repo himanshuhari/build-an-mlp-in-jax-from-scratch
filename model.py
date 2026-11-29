@@ -24,8 +24,14 @@ def split_prng_key(key, num):
     # TODO: split `key` into `num` independent subkeys and return them as a (num, 2) array.
     pass
 
-# Step 3 - sample_normal_matrix (not yet solved)
-# TODO: implement
+# Step 3 - sample_normal_matrix
+import jax
+import jax.numpy as jnp
+
+def sample_normal_matrix(key, shape):
+    return jax.random.normal(key,shape=shape)
+    # TODO: return a jnp array of the given shape with i.i.d. N(0,1) samples drawn from key
+    pass
 
 # Step 4 - sample_input_features (not yet solved)
 # TODO: implement
